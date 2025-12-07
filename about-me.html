@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Ahmed Gomaa</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+/* BODY */
+body{
+  background:#e6f2f8; /* لون خلفية هادي واحترافي */
+  color:#333;
+  text-align:center;
+  padding-bottom:50px;
+}
+
+/* HEADER */
+.header{
+  margin-top:50px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:10px;
+}
+
+/* العنوان */
+.header h1{
+  font-size:36px;
+  color:#ff6f3c;
+  font-weight:700;
+
+}
+
+/* الوصف أسفل العنوان */
+.header p{
+  font-size:18px;
+  color:#555;
+}
+
+/* الصورة دائرية تحت النصوص */
+.header img{
+  width:333px;
+  height:333px;
+  border-radius:50%;
+  object-fit:cover;
+  border:5px solid #ff6f3c;
+  box-shadow:0 8px 20px rgba(0,0,0,0.2);
+  margin-top:10px;
+}
+
+/* BIG NAME */
+.big-name{
+  text-align:center;
+  margin-top:33px;
+}
+
+.big-name h2{
+  font-size:40px;
+  font-weight:700;
+  color:#ff6f3c;
+  letter-spacing:1px;
+  margin-bottom:5px;
+}
+
+.big-name span{
+  font-size:18px;
+  color:#555;
+}
+
+/* CONTENT */
+section{
+  padding:50px 12%;
+  text-align:center;
+}
+
+section h2{
+  font-size:34px;
+  color:#d35400;
+  margin-bottom:20px;
+}
+
+section p{
+  font-size:16px;
+  line-height:1.7;
+  color:#444;
+  width:80%;
+  margin:auto;
+}
+
+/* SKILLS */
+.skills{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content:center;
+  gap:15px;
+  margin-top:25px;
+}
+
+.skill{
+  background:#ffebdd;
+  color:#d35400;
+  padding:10px 25px;
+  border-radius:50px;
+  font-size:16px;
+  transition:.3s;
+  cursor:default;
+}
+
+.skill:hover{
+  transform:scale(1.1);
+  background:#ffd7c0;
+}
+
+/* CONTACT */
+.contact{
+  margin-top:40px;
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+  align-items:center;
+}
+
+.contact a{
+  background:#ff6f3c;
+  color:white;
+  padding:14px 28px;
+  border-radius:10px;
+  font-size:18px;
+  text-decoration:none;
+  width:260px;
+  text-align:center;
+  box-shadow:0 8px 15px rgba(0,0,0,0.2);
+  transition:.3s;
+}
+
+.contact a:hover{
+  background:#ff845c;
+  transform:scale(1.05);
+}
+
+/* BACK BUTTON */
+.back-btn{
+  display:inline-block;
+  margin-top:40px;
+  background:#333;
+  color:white;
+  padding:12px 25px;
+  border-radius:8px;
+  text-decoration:none;
+  transition:.3s;
+}
+
+.back-btn:hover{
+  background:#555;
+  transform:scale(1.05);
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <h1>About Ahmed Gomaa</h1>
+  <p>Web Designer • Creative Thinker</p>
+  <img src="myphoto.jpg" alt="Ahmed Gomaa Photo">
+</div>
+
+<!-- BIG NAME -->
+<div class="big-name">
+  <h2>Ahmed Gomaa</h2>
+  <span>Creative Web Designer</span>
+</div>
+
+<!-- CONTENT -->
+<section>
+  <h2>Who Am I?</h2>
+  <p>
+    Hello! I'm Ahmed Gomaa — a passionate web designer who loves building clean,
+    modern websites and creating unique digital experiences.
+    I focus on simple, eye-catching user interfaces that give visitors the best experience possible.
+  </p>
+<br>
+  <!-- SKILLS -->
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">HTML</div>
+    <div class="skill">CSS</div>
+    <div class="skill">JavaScript</div>
+    <div class="skill">UI/UX Design</div>
+    
+  </div>
+
+  <!-- CONTACT -->
+  <div class="contact">
+    <a href="tel:01068895404">📞 Phone: 01068895404</a>
+    <a href="mailto:ahmed1646422@gmail.com">📧 Email Me</a>
+    <a href="https://wa.me/201068895404" target="_blank">💬 WhatsApp</a>
+  </div>
+
+  <!-- BACK BUTTON -->
+  <a href="index.html" class="back-btn">⬅️ Back To Home</a>
+</section>
+
+</body>
+</html>
